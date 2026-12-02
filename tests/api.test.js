@@ -15,7 +15,7 @@ describe("Server URL storage logic", () => {
   });
 
   it("saves and reads custom server URL in localStorage", () => {
-    saveServerUrl("http://127.0.0");
-    expect(getSavedServerUrl()).toBe("http://127.0.0.1:9000");
+    saveServerUrl("http://localhost:9000");
+    expect(getSavedServerUrl()).toBe("http://localhost:9000");
   });
 });
