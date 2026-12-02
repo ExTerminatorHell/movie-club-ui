@@ -2,9 +2,12 @@ const STORAGE_KEY = "movie_club_api_url";
 export const DEFAULT_API_URL = "http://localhost:8000";
 
 export function normalizeUrl(url) {
-  const trimmed = (url || "").trim();
-  if (!trimmed) return DEFAULT_API_URL;
-  return trimmed.replace(/\/+$/, "");
+  let clean = (url || "").trim();
+  if (!clean) return DEFAULT_API_URL;
+  while (clean.endsWith("/")) {
+    clean = clean.slice(0, -1);
+  }
+  return clean;
 }
 
 export function getSavedServerUrl() {
