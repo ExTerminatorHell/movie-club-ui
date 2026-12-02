@@ -9,4 +9,4 @@ docker run -d -p 8000:8000 ghcr.io/exterminatorhell/movie-club-api:latest
 
 После запуска сервера откройте веб-интерфейс и убедитесь, что в поле адреса сервера указано `http://localhost:8000`.
 
-���-��������� �������� �� GitHub Pages.
+���-��������� �������� �� GitHub Pages..
