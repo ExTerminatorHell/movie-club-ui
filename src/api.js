@@ -1,4 +1,4 @@
-﻿const STORAGE_KEY = "movie_club_api_url";
+const STORAGE_KEY = "movie_club_api_url";
 export const DEFAULT_API_URL = "http://localhost:8000";
 
 export function normalizeUrl(url) {

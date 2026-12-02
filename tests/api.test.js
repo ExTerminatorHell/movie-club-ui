@@ -1,4 +1,4 @@
-﻿import { describe, it, expect, beforeEach } from "vitest";
+import { describe, it, expect, beforeEach } from "vitest";
 import { normalizeUrl, getSavedServerUrl, saveServerUrl, DEFAULT_API_URL } from "../src/api.js";
 
 describe("Server URL storage logic", () => {

@@ -1,4 +1,4 @@
-﻿import { getSavedServerUrl, saveServerUrl, requestApi } from "./api.js";
+import { getSavedServerUrl, saveServerUrl, requestApi } from "./api.js";
 
 const urlInput = document.getElementById("server-url");
 const statusEl = document.getElementById("server-status");
